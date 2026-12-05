@@ -4,9 +4,9 @@ namespace ScratchLogin\Authenticator;
 
 use MediaWiki\Session\Session;
 use MediaWiki\Logger\LoggerFactory;
+use MediaWiki\Html\Html;
 use MessageLocalizer;
 use Message;
-use Html;
 use Exception;
 
 class ProjectCommentAuthenticator extends Authenticator {

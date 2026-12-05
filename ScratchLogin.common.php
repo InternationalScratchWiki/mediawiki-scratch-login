@@ -3,6 +3,7 @@
 use MediaWiki\User\UserFactory;
 use MediaWiki\Logger\LoggerFactory;
 use Wikimedia\Timestamp\ConvertibleTimestamp;
+use MediaWiki\Html\Html;
 
 define('USER_API_LINK', 'https://api.scratch.mit.edu/users/%s/');
 
