@@ -2,6 +2,7 @@
 require_once __DIR__ . '/ScratchLogin.common.php';
 
 use MediaWiki\User\UserFactory;
+use MediaWiki\Html\Html;
 
 class SpecialScratchLogin extends ScratchSpecialPage {
 	function __construct(UserFactory $userFactory) {

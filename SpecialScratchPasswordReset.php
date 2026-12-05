@@ -4,6 +4,7 @@ require_once __DIR__ . '/ScratchLogin.common.php';
 use MediaWiki\Auth\TemporaryPasswordAuthenticationRequest;
 use MediaWiki\Auth\AuthManager;
 use MediaWiki\User\UserFactory;
+use MediaWiki\Html\Html;
 
 class SpecialScratchPasswordReset extends ScratchSpecialPage {
 	private AuthManager $authManager;
